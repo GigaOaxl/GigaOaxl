@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 120" width="430" height="120" role="img" aria-label="Zwei Katzen füttern: 0x gefüttert">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 120" width="430" height="120" role="img" aria-label="Zwei Katzen füttern: 1x gefüttert">
 <style>
   .blink { transform-box: fill-box; transform-origin: center; animation: blk 5.5s infinite; }
   .blink2 { transform-box: fill-box; transform-origin: center; animation: blk 6.8s 1.7s infinite; }
@@ -8,10 +8,10 @@
 <rect x="1" y="1" width="428" height="118" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
 
 <text x="20" y="25" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#38bdf8">ZWEI KATZEN</text>
-<text x="410" y="25" text-anchor="end" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#64748b">0x gefüttert</text>
+<text x="410" y="25" text-anchor="end" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#64748b">1x gefüttert</text>
 
 <text x="20" y="54" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">Kurz Leckerli dalassen?</text>
-<text x="20" y="74" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#94a3b8">Warten noch auf das erste Leckerli.</text>
+<text x="20" y="74" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#94a3b8">Zuletzt von @GigaOaxl</text>
 
 <rect x="20" y="84" width="142" height="23" rx="6" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.38)" stroke-width="1"/>
 <text x="91" y="99" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="600" fill="#38bdf8">Leckerli geben -&gt;</text>
