@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 120" width="100%" role="img" aria-label="Zwei Katzen füttern: 0x gefüttert">
+<style>
+  .blink { transform-box: fill-box; transform-origin: center; animation: blk 5.5s infinite; }
+  .blink2 { transform-box: fill-box; transform-origin: center; animation: blk 6.8s 1.7s infinite; }
+  @keyframes blk { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+  @media (prefers-reduced-motion: reduce) { .blink, .blink2 { animation: none !important; } }
+</style>
+<rect x="1" y="1" width="428" height="118" rx="12" fill="#ffffff" stroke="#dbe3ef" stroke-width="1.2"/>
+
+<text x="20" y="25" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#0284c7">ZWEI KATZEN</text>
+<text x="410" y="25" text-anchor="end" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#64748b">0x gefüttert</text>
+
+<text x="20" y="54" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="14" font-weight="600" fill="#0f172a">Kurz Leckerli dalassen?</text>
+<text x="20" y="74" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#475569">Warten noch auf das erste Leckerli.</text>
+
+<rect x="20" y="84" width="142" height="23" rx="6" fill="rgba(2,132,199,0.09)" stroke="rgba(2,132,199,0.35)" stroke-width="1"/>
+<text x="91" y="99" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="600" fill="#0284c7">Leckerli geben -&gt;</text>
+
+<!-- Cat 1 (left, calm) -->
+<g transform="translate(278, 44)" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 22 L10 6 L22 15 Q32 12 42 15 L54 6 L56 22 Q60 36 52 48 Q32 56 12 48 Q4 36 8 22 Z" fill="#f1f5f9"/>
+  <circle cx="22" cy="30" r="2.2" fill="#0284c7" stroke="none" class="blink"/>
+  <circle cx="42" cy="30" r="2.2" fill="#0284c7" stroke="none" class="blink"/>
+  <path d="M29 36 L32 39 L35 36"/>
+  <path d="M12 35 L4 34 M12 39 L5 41 M52 35 L60 34 M52 39 L59 41" stroke-width="1.2" stroke="#64748b"/>
+</g>
+
+<!-- Cat 2 (right, slightly smaller) -->
+<g transform="translate(348, 52)" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 19 L8 5 L19 13 Q28 10 37 13 L48 5 L50 19 Q53 31 46 42 Q28 49 10 42 Q3 31 6 19 Z" fill="#f1f5f9"/>
+  <circle cx="19" cy="26" r="2" fill="#d97706" stroke="none" class="blink2"/>
+  <circle cx="37" cy="26" r="2" fill="#d97706" stroke="none" class="blink2"/>
+  <path d="M25 31 L28 34 L31 31"/>
+  <path d="M10 31 L3 30 M10 35 L4 36 M46 31 L53 30 M46 35 L52 36" stroke-width="1.2" stroke="#64748b"/>
+</g>
+</svg>

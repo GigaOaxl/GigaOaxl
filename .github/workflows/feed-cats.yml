@@ -1,0 +1,45 @@
+name: Feed Cats
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: feed-cats
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    if: github.event.issue.title == 'feed-cats'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update cat counter and SVGs
+        env:
+          FEEDER: ${{ github.actor }}
+        run: python3 scripts/render_cats.py --feeder "$FEEDER"
+
+      - name: Commit updated state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cats.json assets/cats-dark.svg assets/cats-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: cats fed [skip ci]"
+            git push
+          fi
+
+      - name: Reply and close issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          FEEDER: ${{ github.actor }}
+        run: |
+          COUNT=$(python3 -c 'import json; print(json.load(open("data/cats.json"))["count"])')
+          gh issue comment "$ISSUE_NUMBER" --body "Danke @$FEEDER! Die zwei Katzen wurden jetzt ${COUNT}x gefüttert."
+          gh issue close "$ISSUE_NUMBER" --reason completed

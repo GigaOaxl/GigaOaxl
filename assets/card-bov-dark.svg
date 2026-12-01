@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 182" width="100%" role="img" aria-label="better-overview (bov) - öffentliches Projekt: tmux Workspace Launcher für KI-CLI-Sessions">
+<defs>
+  <linearGradient id="bovbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0d1424"/>
+    <stop offset="1" stop-color="#111a2e"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="878" height="180" rx="14" fill="url(#bovbg)" stroke="rgba(56,189,248,0.42)" stroke-width="1.5"/>
+
+<rect x="28" y="22" width="114" height="22" rx="11" fill="rgba(52,211,153,0.12)" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="41" cy="33" r="3.5" fill="#34d399"/>
+<text x="52" y="36.5" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#34d399">PUBLIC REPO</text>
+
+<text x="28" y="74" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" fill="#e2e8f0">better-overview <tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="500" fill="#38bdf8">(bov)</tspan></text>
+<text x="28" y="99" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#94a3b8">Mehrere KI-Sessions (Claude, Gemini, Codex, Shells) in einem tmux-Fenster.</text>
+<text x="28" y="119" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#94a3b8">Snap-Grids, Live-Status, Agenten-Chat und laufende Sessions übernehmen.</text>
+
+<rect x="28" y="134" width="96" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="76.0" y="148.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">Python 3.11+</text>
+<rect x="132" y="134" width="42" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="153.0" y="148.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">tmux</text>
+<rect x="182" y="134" width="96" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="230.0" y="148.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">Linux / WSL2</text>
+<rect x="286" y="134" width="69" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="320.5" y="148.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">47 Tests</text>
+<rect x="363" y="134" width="109" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="417.5" y="148.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">0 Dependencies</text>
+
+<g transform="translate(558, 22)">
+  <rect x="0" y="0" width="294" height="138" rx="10" fill="#080d18" stroke="#1e293b" stroke-width="1.2"/>
+
+  <rect x="8" y="11" width="140" height="53" rx="4" fill="none" stroke="#fbbf24" stroke-width="1.2"/>
+  <rect x="14" y="5" width="76" height="12" rx="2" fill="#fbbf24"/>
+  <text x="52" y="14" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8.5" font-weight="700" fill="#0b1020">claude: api</text>
+  <text x="16" y="31" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8.5" fill="#34d399">● BUSY</text>
+  <text x="56" y="31" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8.5" fill="#cbd5e1">auth refactor</text>
+  <text x="16" y="45" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8" fill="#64748b">+14 -3 controller.py</text>
+  <text x="16" y="57" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8" fill="#94a3b8">&gt; running tests...</text>
+
+  <rect x="154" y="11" width="132" height="53" rx="4" fill="none" stroke="#38bdf8" stroke-width="1"/>
+  <rect x="160" y="5" width="42" height="12" fill="#080d18"/>
+  <text x="164" y="14" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8.5" font-weight="600" fill="#38bdf8">status</text>
+  <text x="162" y="30" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8" fill="#34d399">● busy  37% api</text>
+  <text x="162" y="42" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8" fill="#94a3b8">○ idle  14% tests</text>
+  <text x="162" y="55" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8" fill="#38bdf8">5h 18% · W 42%</text>
+
+  <rect x="8" y="71" width="278" height="43" rx="4" fill="none" stroke="#38bdf8" stroke-width="1"/>
+  <rect x="14" y="65" width="64" height="12" fill="#080d18"/>
+  <text x="18" y="74" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8.5" font-weight="600" fill="#38bdf8">agent-chat</text>
+  <text x="16" y="90" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8" fill="#c084fc">11:01 tests -&gt; api:</text>
+  <text x="115" y="90" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8" fill="#cbd5e1">48/48 tests green</text>
+  <text x="16" y="103" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8" fill="#38bdf8">11:02 review -&gt; api:</text>
+  <text x="120" y="103" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8" fill="#cbd5e1">diff clean, LGTM</text>
+
+  <rect x="6" y="119" width="282" height="14" rx="3" fill="#fbbf24"/>
+  <text x="12" y="129" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8" font-weight="700" fill="#0b1020">1:Backend* 2:Frontend</text>
+  <text x="282" y="129" text-anchor="end" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8" font-weight="700" fill="#0b1020">Repo öffnen -&gt;</text>
+</g>
+</svg>

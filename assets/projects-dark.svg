@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 186" width="100%" role="img" aria-label="Weitere Projekte: Homeserver-Dashboard, Agenten und Pipeline, Auto-Wartungs-Tracker">
+<g transform="translate(0, 0)">
+<rect x="1" y="1" width="280" height="184" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+<text x="20" y="30" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#64748b">privat · läuft zu Hause</text>
+<text x="20" y="56" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="16.5" font-weight="700" fill="#e2e8f0">Homeserver-Dashboard</text>
+<text x="20" y="82" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#94a3b8">Eigene Oberfläche für Smart Home,</text>
+<text x="20" y="101" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#94a3b8">Medien, Finanzen, Kalender und</text>
+<text x="20" y="120" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#94a3b8">Aufgaben auf dem eigenen Server.</text>
+<rect x="20" y="144" width="56" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="48.0" y="158.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">Laravel</text>
+<rect x="81" y="144" width="62" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="112.0" y="158.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">Livewire</text>
+<rect x="148" y="144" width="49" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="172.5" y="158.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">Docker</text>
+<rect x="202" y="144" width="56" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="230.0" y="158.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">Ansible</text>
+</g>
+<g transform="translate(299, 0)">
+<rect x="1" y="1" width="280" height="184" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+<text x="20" y="30" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#64748b">privat · im Alltag</text>
+<text x="20" y="56" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="16.5" font-weight="700" fill="#e2e8f0">Agenten &amp; Pipeline</text>
+<text x="20" y="82" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#94a3b8">Isolierte Agenten-Umgebung mit</text>
+<text x="20" y="101" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#94a3b8">nftables-Sperre, Proxy-Allowlist,</text>
+<text x="20" y="120" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#94a3b8">Remote-MCPs und Mutation-Gate.</text>
+<rect x="20" y="144" width="49" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="44.5" y="158.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">Python</text>
+<rect x="74" y="144" width="40" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="94.0" y="158.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">MCP</text>
+<rect x="119" y="144" width="62" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="150.0" y="158.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">nftables</text>
+<rect x="186" y="144" width="43" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="207.5" y="158.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">OAuth</text>
+</g>
+<g transform="translate(598, 0)">
+<rect x="1" y="1" width="280" height="184" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+<text x="20" y="30" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#64748b">privat · Hardware</text>
+<text x="20" y="56" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="16.5" font-weight="700" fill="#e2e8f0">Auto-Wartungs-Tracker</text>
+<text x="20" y="82" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#94a3b8">Ein ESP32 mit GPS zählt Fahrten,</text>
+<text x="20" y="101" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#94a3b8">erinnert an Wartungen und synct</text>
+<text x="20" y="120" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#94a3b8">direkt mit dem Homeserver.</text>
+<rect x="20" y="144" width="43" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="41.5" y="158.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">ESP32</text>
+<rect x="68" y="144" width="40" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="88.0" y="158.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">GPS</text>
+<rect x="113" y="144" width="40" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="133.0" y="158.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">C++</text>
+<rect x="158" y="144" width="56" height="22" rx="6" fill="#162033" stroke="#243247" stroke-width="1"/><text x="186.0" y="158.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#cbd5e1">Laravel</text>
+</g>
+</svg>
