@@ -55,7 +55,7 @@ def render_svg(mode: str, count: int, last_feeder: str) -> str:
     else:
         status_line = "Warten noch auf das erste Leckerli."
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 120" width="100%" role="img" aria-label="Zwei Katzen füttern: {escape(counter_label)}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 120" width="430" height="120" role="img" aria-label="Zwei Katzen füttern: {escape(counter_label)}">
 <style>
   .blink {{ transform-box: fill-box; transform-origin: center; animation: blk 5.5s infinite; }}
   .blink2 {{ transform-box: fill-box; transform-origin: center; animation: blk 6.8s 1.7s infinite; }}

@@ -90,26 +90,20 @@ Damit auf dem eigenen Server nicht dauernd irgendwas kaputtgeht, habe ich über 
 
 ## Kleinigkeiten
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ram-slots-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/ram-slots-light.svg">
-  <img src="assets/ram-slots-dark.svg" alt="4 RAM-Slots: 3 aktiv, Slot 3 streikt" width="100%">
-</picture>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/GigaOaxl/GigaOaxl/issues/new?title=feed-cats&body=Einfach+auf+Create+klicken,+um+den+zwei+Katzen+ein+Leckerli+zu+geben!">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cats-light.svg">
-  <img src="assets/cats-dark.svg" alt="Zwei Katzen füttern" width="100%">
-</picture>
-</a>
-</td>
-</tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ram-slots-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ram-slots-light.svg">
+    <img src="assets/ram-slots-dark.svg" alt="4 RAM-Slots: 3 aktiv, Slot 3 streikt" width="49%">
+  </picture>
+  <a href="https://github.com/GigaOaxl/GigaOaxl/issues/new?title=feed-cats&body=Einfach+auf+Create+klicken,+um+den+zwei+Katzen+ein+Leckerli+zu+geben!">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cats-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/cats-light.svg">
+      <img src="assets/cats-dark.svg" alt="Zwei Katzen füttern" width="49%">
+    </picture>
+  </a>
+</p>
 
 <div align="center">
 

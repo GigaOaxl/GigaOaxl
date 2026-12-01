@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 186" width="100%" role="img" aria-label="Weitere Projekte: Homeserver-Dashboard, Agenten und Pipeline, Auto-Wartungs-Tracker">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 186" width="880" height="186" role="img" aria-label="Weitere Projekte: Homeserver-Dashboard, Agenten und Pipeline, Auto-Wartungs-Tracker">
 <g transform="translate(0, 0)">
 <rect x="1" y="1" width="280" height="184" rx="12" fill="#ffffff" stroke="#dbe3ef" stroke-width="1.2"/>
 <text x="20" y="30" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#64748b">privat · läuft zu Hause</text>

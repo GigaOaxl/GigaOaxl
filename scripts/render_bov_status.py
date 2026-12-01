@@ -132,7 +132,7 @@ def render_svg(mode: str, latest_repo: str, commits_7d: int, streak_days: int, u
     activity_text = f"{commits_7d} contribs / 7d" if commits_7d > 0 else "active on github"
     streak_text = f"streak {streak_days}d" if streak_days > 0 else "3/4 RAM ok"
     right_info = f"{activity_text}  |  {streak_text}  |  {updated_utc}"
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 38" width="100%" role="img" aria-label="bov live status bar: {repo_label}, {escape(activity_text)}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 38" width="880" height="38" role="img" aria-label="bov live status bar: {repo_label}, {escape(activity_text)}">
 <style>
   .pulse {{ animation: bp 2.6s ease-in-out infinite; }}
   @keyframes bp {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.35; }} }}

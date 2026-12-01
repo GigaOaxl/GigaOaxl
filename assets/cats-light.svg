@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 120" width="100%" role="img" aria-label="Zwei Katzen füttern: 0x gefüttert">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 120" width="430" height="120" role="img" aria-label="Zwei Katzen füttern: 0x gefüttert">
 <style>
   .blink { transform-box: fill-box; transform-origin: center; animation: blk 5.5s infinite; }
   .blink2 { transform-box: fill-box; transform-origin: center; animation: blk 6.8s 1.7s infinite; }
