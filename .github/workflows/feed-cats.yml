@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/cats.json assets/cats-dark.svg assets/cats-light.svg README.md
+          git add -A data/cats.json assets/ README.md
           if ! git diff --cached --quiet; then
             git commit -m "chore: cats fed [skip ci]"
             git push

@@ -112,17 +112,19 @@ def main() -> None:
     count = int(state.get("count", 0))
     last_feeder = str(state.get("last_feeder", ""))
 
+    # Versioned filename (cats-dark-<count>.svg) bypasses Fastly/GitHub CDN path caching completely.
     assets_dir = repo_root / "assets"
+    for old_svg in assets_dir.glob("cats-*.svg"):
+        old_svg.unlink()
     for mode in ("dark", "light"):
-        (assets_dir / f"cats-{mode}.svg").write_text(render_svg(mode, count, last_feeder), encoding="utf-8")
+        (assets_dir / f"cats-{mode}-{count}.svg").write_text(render_svg(mode, count, last_feeder), encoding="utf-8")
 
-    # Use direct raw.githubusercontent.com URL with ?v=<count> so GitHub's 302 redirect does not strip the query string.
     readme_path = repo_root / "README.md"
     if readme_path.exists():
         readme_text = readme_path.read_text(encoding="utf-8")
         updated = re.sub(
-            r"(?:https://raw\.githubusercontent\.com/GigaOaxl/GigaOaxl/main/)?assets/cats-(dark|light)\.svg(?:\?v=\d+)?",
-            rf"https://raw.githubusercontent.com/GigaOaxl/GigaOaxl/main/assets/cats-\1.svg?v={count}",
+            r"(?:https://raw\.githubusercontent\.com/GigaOaxl/GigaOaxl/main/)?assets/cats-(dark|light)(?:-\d+)?\.svg(?:\?v=\d+)?",
+            rf"assets/cats-\1-{count}.svg",
             readme_text,
         )
         if updated != readme_text:
