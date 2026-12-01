@@ -116,6 +116,18 @@ def main() -> None:
     for mode in ("dark", "light"):
         (assets_dir / f"cats-{mode}.svg").write_text(render_svg(mode, count, last_feeder), encoding="utf-8")
 
+    # Append ?v=<count> in README.md so GitHub's CDN serves the updated SVG right away.
+    readme_path = repo_root / "README.md"
+    if readme_path.exists():
+        readme_text = readme_path.read_text(encoding="utf-8")
+        updated = re.sub(
+            r"assets/cats-(dark|light)\.svg(?:\?v=\d+)?",
+            rf"assets/cats-\1.svg?v={count}",
+            readme_text,
+        )
+        if updated != readme_text:
+            readme_path.write_text(updated, encoding="utf-8")
+
 
 if __name__ == "__main__":
     main()
