@@ -98,9 +98,9 @@ Damit auf dem eigenen Server nicht dauernd irgendwas kaputtgeht, habe ich über 
   </picture>
   <a href="https://github.com/GigaOaxl/GigaOaxl/issues/new?title=feed-cats&body=Einfach+auf+Create+klicken,+um+den+zwei+Katzen+ein+Leckerli+zu+geben!">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cats-dark-5.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cats-light-5.svg">
-      <img src="assets/cats-dark-5.svg" alt="Zwei Katzen füttern" width="49%">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cats-dark-6.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/cats-light-6.svg">
+      <img src="assets/cats-dark-6.svg" alt="Zwei Katzen füttern" width="49%">
     </picture>
   </a>
 </p>
