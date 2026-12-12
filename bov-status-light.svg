@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 38" width="880" height="38" role="img" aria-label="bov live status bar: better-overview, 6 contribs / 7d">
+<style>
+  .pulse { animation: bp 2.6s ease-in-out infinite; }
+  @keyframes bp { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  @media (prefers-reduced-motion: reduce) { .pulse { animation: none !important; } }
+</style>
+<rect x="1" y="1" width="878" height="36" rx="8" fill="#f1f5fb" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="6" y="6" width="84" height="26" rx="5" fill="#0284c7"/>
+<text x="48" y="22.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" font-weight="700" fill="#ffffff">[bov]</text>
+
+<circle cx="106" cy="19" r="3.5" fill="#059669" class="pulse"/>
+<text x="117" y="22.5" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" font-weight="600" fill="#0f172a">1:better-overview*</text>
+<text x="295" y="22.5" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" fill="#64748b">2:homeserver</text>
+
+<text x="864" y="22.5" text-anchor="end" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#334155">6 contribs / 7d  |  3/4 RAM ok  |  05:13 UTC</text>
+</svg>
